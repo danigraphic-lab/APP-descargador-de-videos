@@ -1,0 +1,42 @@
+USO RESPONSABLE
+===============
+
+Esta app sirve para descargar vídeos públicos de las plataformas. Cualquier otro
+uso, y lo que se haga con los vídeos descargados, es responsabilidad de cada
+usuario.
+
+Que un vídeo sea público no significa que sea libre de derechos. La app es una
+herramienta gratuita pensada para usos legítimos,
+como guardar tus propias publicaciones, hacer copias de seguridad de tu trabajo
+o descargar material para el que tienes permiso.
+
+Úsala solo con:
+- Contenido creado por ti.
+- Contenido de otras personas, con su permiso.
+- Contenido con una licencia que lo permita (por ejemplo, Creative Commons,
+  respetando sus condiciones) o de dominio público.
+
+No la uses para:
+- Volver a publicar, vender o distribuir contenido ajeno sin permiso.
+- Hacer pasar por tuyo el trabajo de otra persona.
+- Acceder a contenido que no tienes derecho a ver.
+
+Ten en cuenta:
+- Muchas plataformas restringen las descargas en sus condiciones de uso, aunque
+  el vídeo sea público. Incumplirlas puede tener consecuencias en tu cuenta.
+- La ley sobre derechos de autor cambia según el país.
+- La app no elimina protecciones DRM.
+- No compartas nunca tu archivo cookies.txt: da acceso a tu cuenta.
+
+La aplicación se ofrece «tal cual», sin garantías, según la licencia MIT (ver LICENSE).
+
+Proyecto independiente, sin relación con las plataformas que aparecen en él.
+Los nombres y marcas pertenecen a sus propietarios.
+
+Los iconos de las plataformas que aparecen en la app (YouTube, Instagram,
+TikTok y las demás) se han dibujado desde cero para este proyecto. Se inspiran
+en la imagen de cada plataforma solo para identificarla y distinguirla de las
+demás, pero no son sus logos oficiales: no se ha usado ni se incluye ningún
+archivo de logo oficial.
+
+Este texto es informativo y no constituye asesoramiento legal.

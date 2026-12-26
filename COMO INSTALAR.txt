@@ -1,0 +1,74 @@
+﻿CÓMO INSTALAR DESCARGADOR DE VÍDEOS
+===================================
+
+NO NECESITAS INSTALAR PYTHON NI NADA MÁS A MANO.
+El instalador comprueba qué falta en tu PC y lo instala por ti.
+
+
+ANTES DE EMPEZAR
+----------------
+- Windows 11, o Windows 10 actualizado. No funciona en Mac ni en móvil.
+- Conexión a internet.
+- Alrededor de 1 GB libre en el disco.
+
+
+INSTALACIÓN
+-----------
+1. Extrae el zip: clic derecho sobre él > «Extraer todo».
+   Elige una carpeta que no vayas a borrar, por ejemplo Documentos.
+   No ejecutes nada desde dentro del zip sin extraerlo.
+
+2. Entra en la carpeta «Descargador» y haz doble clic en «instalar.bat»
+   (puede aparecer solo como «instalar»).
+
+3. Si Windows muestra un aviso azul, pulsa «Más información» y después
+   «Ejecutar de todas formas». Sale porque la app no está firmada. Descárgala
+   solo desde la página oficial de @danigraphic en GitHub.
+
+4. Se abrirá una ventana negra. Espera sin cerrarla: la primera vez tarda unos
+   minutos. Si Windows pide permiso para instalar algo, acéptalo.
+
+5. Cuando ponga «Listo», la app se abre sola.
+
+A partir de ahí, ábrela desde el escritorio o desde el menú Inicio.
+
+
+IMPORTANTE
+----------
+- No borres la carpeta «Descargador»: la app funciona desde ella.
+- Si la mueves de sitio, vuelve a ejecutar «instalar.bat».
+- No abras «descargador.py» con doble clic. Es el código de la app, no el
+  programa para abrirla.
+
+
+ACTUALIZAR A UNA VERSIÓN NUEVA
+------------------------------
+1. Extrae el zip nuevo en el mismo sitio y acepta sustituir los archivos.
+2. Ejecuta «instalar.bat». Se conservan tu historial y tus ajustes.
+
+
+SI ALGO FALLA
+-------------
+- «No se ha podido instalar Python»: descárgalo de https://www.python.org,
+  marca «Add python.exe to PATH» al instalarlo y ejecuta «instalar.bat» otra vez.
+- Dice que no encuentra FFmpeg o Deno: reinicia el PC y ejecuta «instalar.bat»
+  otra vez.
+- Dice que «winget» no se reconoce: instala «Instalador de aplicación» desde
+  Microsoft Store y vuelve a probar.
+- Un vídeo pide iniciar sesión: en la app, Ajustes > «Cómo conseguir el archivo
+  cookies.txt».
+- Una red deja de funcionar: Ajustes > «Actualizar yt-dlp» y reabre la app.
+
+
+DESINSTALAR
+-----------
+1. Cierra la app.
+2. Borra la carpeta «Descargador» y los accesos directos del escritorio y del
+   menú Inicio.
+3. Para borrar también el historial y los ajustes: pulsa Windows + R, escribe
+   %LOCALAPPDATA% y borra la carpeta «Descargador» que hay dentro.
+Python, FFmpeg y Deno se quedan en el PC. Si no los usas para nada más, puedes
+quitarlos desde Configuración > Aplicaciones.
+
+
+Desarrollado con IA por @danigraphic

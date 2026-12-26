@@ -1,0 +1,25 @@
+Iconos de las plataformas
+=========================
+
+Los iconos de las plataformas que aparecen en la app (YouTube, Instagram,
+TikTok y las demás) se han dibujado desde cero para este proyecto. Se inspiran
+en la imagen de cada plataforma solo para identificarla y distinguirla de las
+demás, pero no son sus logos oficiales: no se ha usado ni se incluye ningún
+archivo de logo oficial.
+
+Mientras esta carpeta esté vacía, la app usa esos iconos propios.
+Si pones aquí una imagen con el nombre de una plataforma, se usará esa
+(PNG con fondo transparente, cuadrado, de 128 a 512 px; también vale .svg):
+
+  youtube.png
+  instagram.png
+  tiktok.png
+  pinterest.png
+  facebook.png
+  twitch.png
+  x.png
+  threads.png
+  reddit.png
+  kick.png
+
+Después cierra y vuelve a abrir la app.

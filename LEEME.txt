@@ -1,0 +1,17 @@
+Descargador de vídeos 2.1.8
+===========================
+
+Para instalarla o actualizarla, abre COMO INSTALAR.txt.
+
+Tus datos (historial, ajustes, registro.txt y errores.log) están en
+%LOCALAPPDATA%\Descargador (Ajustes > Mantenimiento > Abrir carpeta de datos).
+
+Desarrollado con IA por @danigraphic
+Instagram: https://www.instagram.com/danigraphic/
+TikTok:    https://www.tiktok.com/@danigraphic
+YouTube:   https://www.youtube.com/@danigraphic_yt
+Facebook:  https://www.facebook.com/danigraphic.es/
+
+Uso responsable: esta app sirve para descargar vídeos públicos de las
+plataformas. Cualquier otro uso, y lo que se haga con los vídeos descargados,
+es responsabilidad de cada usuario. Más detalles en USO_RESPONSABLE.txt.

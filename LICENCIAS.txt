@@ -1,0 +1,25 @@
+Descargador de vídeos 2.1.8 — componentes y licencias
+
+Las licencias son condiciones legales de uso y distribución del software.
+No implican ninguna conexión ni envío de datos: la app solo se conecta a las
+webs de los enlaces que pegas (y a PyPI cuando pulsas «Actualizar yt-dlp»).
+
+Componentes que instala instalar.bat (en el entorno propio "venv"):
+- PySide6 / Qt for Python ........ LGPL v3 (interfaz)
+- yt-dlp ......................... The Unlicense, dominio público (motor de descarga)
+- curl_cffi ...................... MIT (imitación de navegador para TikTok)
+- Dependencias de yt-dlp[default]  Licencias permisivas (MIT, BSD, Apache 2.0, MPL 2.0)
+
+Herramientas externas (se instalan aparte con winget; no van dentro de la app):
+- FFmpeg (Gyan.FFmpeg) ........... GPL v3 (la instala cada usuario; esta app no la incluye)
+- Deno ........................... MIT (intérprete de JavaScript para YouTube)
+
+Código propio de la app: licencia MIT, (c) 2026 danigraphic (ver LICENSE).
+
+Iconos de las plataformas
+Los iconos de las plataformas que aparecen en la app (YouTube, Instagram,
+TikTok y las demás) se han dibujado desde cero para este proyecto. Se inspiran
+en la imagen de cada plataforma solo para identificarla y distinguirla de las
+demás, pero no son sus logos oficiales: no se ha usado ni se incluye ningún
+archivo de logo oficial.
+Las marcas pertenecen a sus propietarios.
